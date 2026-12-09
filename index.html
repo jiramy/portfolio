@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yasuda Shin Portfolio | 安田 慎 ポートフォリオサイト</title>
+  <meta name="description" content="ディレクション・顧客との打ち合わせ・コーディングを中心に担当したWebサイト制作の実績と、AIを使った業務改善の取り組みをまとめたポートフォリオ。">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="top">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">YASUDA SHIN<span>.</span></a>
+      <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="メイン">
+        <a href="#works">Works</a>
+        <a href="#strengths">Strengths</a>
+        <a href="#role">Role</a>
+        <a href="#process">Process</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero__eyebrow reveal">YASUDA SHIN</p>
+        <h1 class="hero__title hero__title--en reveal"><em>PORTFOLIO</em></h1>
+        <p class="hero__role reveal">仕組みをつくり、数字まで回す<br class="sp-only">Webディレクター</p>
+        <p class="hero__lead reveal">
+          お客様との打ち合わせから、サイトの設計・進行管理、そして実装まで。
+          これらを中心に担当してきたWebサイト制作の実績と、AIを使った業務改善の取り組みをまとめました。
+        </p>
+        <ul class="hero__stats reveal">
+          <li><a href="work.html?id=support-plan-ai"><strong>約4時間<i>→</i>1時間以内</strong><span>書類の作成時間（AI自動化）</span></a></li>
+          <li><a href="work.html?id=growup"><strong>月0件<i>→</i>月10件</strong><span>LP経由の問い合わせ</span></a></li>
+          <li><a href="#about"><strong>4名</strong><span>チームのマネジメント・予算管理</span></a></li>
+        </ul>
+      </div>
+      <div class="hero__marquee" aria-hidden="true"></div>
+    </section>
+
+    <!-- Works -->
+    <section class="section section--white" id="works">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">Works</h2>
+            <p class="sec-head__ja">制作実績 ── Webサイト制作と業務改善</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="カテゴリで絞り込み"></div>
+        </div>
+        <div class="works" id="works-grid"></div>
+      </div>
+    </section>
+
+    <!-- Strengths -->
+    <section class="section" id="strengths">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">Strengths</h2>
+            <p class="sec-head__ja">強み ── 実績から見えること</p>
+          </div>
+        </div>
+        <div class="strengths strengths--four reveal">
+          <article class="strength">
+            <p class="strength__num en">01</p>
+            <h3 class="strength__title">仕組みで<br>業務を変える</h3>
+            <p class="strength__text">現場の業務フローを整理して、人に頼りきりにならず続けて回る仕組みに置き換えてきました。AIを使った書類作成の自動化や、社内で更新し続けられるサイトの運用体制づくりを担当しています。</p>
+            <ul class="strength__proof">
+              <li><a href="work.html?id=support-plan-ai"><strong>作成時間 約4時間→1時間以内</strong><span>個別支援計画書のAI自動化（Googleフォーム×GAS×ChatGPT）</span></a></li>
+              <li><a href="work.html?id=wsh-corporate"><strong>社内で更新できるCMS設計と運用体制</strong><span>WSH コーポレートサイト</span></a></li>
+            </ul>
+          </article>
+          <article class="strength">
+            <p class="strength__num en">02</p>
+            <h3 class="strength__title">チームを動かす<br>マネジメント</h3>
+            <p class="strength__text">Webチームの係長として、メンバー4名のマネジメント、事業計画の策定、予算管理を担当しました。障がいのある方の特性に合わせて作業を切り分け、品質と納期を守れる分担体制をつくってきました。</p>
+            <ul class="strength__proof">
+              <li><a href="#about"><strong>メンバー4名のマネジメント・事業計画・予算管理</strong><span>Career ／ ワンダーストレージクリエイション</span></a></li>
+              <li><a href="#role"><strong>障がいのある方と分担する制作体制</strong><span>Role ／ Team</span></a></li>
+            </ul>
+          </article>
+          <article class="strength">
+            <p class="strength__num en">03</p>
+            <h3 class="strength__title">数字で結果を出す<br>改善</h3>
+            <p class="strength__text">つくって終わりではなく、公開後や導入後の結果まで見て改善します。LPでは広告運用と解析を続けて、問い合わせを増やしました。</p>
+            <ul class="strength__proof">
+              <li><a href="work.html?id=growup"><strong>問い合わせ 月0件→月10件／入所 毎月3名ほど</strong><span>ぐろーあっぷ 事業所LP（Google広告・GA4・Search Console）</span></a></li>
+            </ul>
+          </article>
+          <article class="strength">
+            <p class="strength__num en">04</p>
+            <h3 class="strength__title">制作現場がわかる<br>ディレクション</h3>
+            <p class="strength__text">お客様との打ち合わせから、ワイヤーフレーム・進行管理、コーディングまで自分で担当してきました。実装の手間や難しさがわかるので、無理のないスケジュールと品質の両立を考えながら進められます。</p>
+            <ul class="strength__proof">
+              <li><a href="#works"><strong>ディレクション・構築を担当した10作品</strong><span>Works</span></a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Role -->
+    <section class="section section--dark" id="role">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">Role</h2>
+            <p class="sec-head__ja">担当範囲 ── 打ち合わせからコーディングまで</p>
+          </div>
+        </div>
+        <div class="roles reveal">
+          <article class="role">
+            <p class="role__num">01</p>
+            <h3 class="role__en">Meeting</h3>
+            <p class="role__ja">お客様との打ち合わせ</p>
+            <p class="role__text">上長から「Webをつくりたい」という案件を受け、お客様への「どんな形でつくりたいか」のヒアリングからスタート。コーポレートサイトにするのか、ランディングページにするのか、サイトの形式から一緒に決め、予算・納期・更新方法まで自分で決めて制作を進めます。</p>
+            <ul class="role__list">
+              <li>目的・ターゲットのヒアリング</li>
+              <li>サイト形式（コーポレート／LPなど）の提案</li>
+              <li>予算・納期・更新方法の決定</li>
+            </ul>
+          </article>
+          <article class="role">
+            <p class="role__num">02</p>
+            <h3 class="role__en">Direction</h3>
+            <p class="role__ja">ディレクション</p>
+            <p class="role__text">Adobe XDでワイヤーフレームを作ってサイト構成を設計し、デザインはデザイナー、または就労支援事業所で働く障がいのある方に依頼。スケジュールに余力があれば障がいのある方へ、急ぎの案件は正社員で仕上げるなど、状況に合わせて作業を割り振りながら進行します。</p>
+            <ul class="role__list">
+              <li>ワイヤーフレーム作成（Adobe XD）</li>
+              <li>メンバーの特性に合わせた作業の割り振り</li>
+              <li>進行・スケジュール管理</li>
+            </ul>
+          </article>
+          <article class="role">
+            <p class="role__num">03</p>
+            <h3 class="role__en">Coding</h3>
+            <p class="role__ja">コーディング</p>
+            <p class="role__text">チームで作った自社のWordPressテンプレートをベースに、各サイトのデザインを実装。どの端末でも見やすく、公開後も運用しやすい形に仕上げます。お客様からカスタマイズの要望があれば、カスタムフィールドで機能を追加して対応します。</p>
+            <ul class="role__list">
+              <li>レスポンシブコーディング</li>
+              <li>自社WordPressテンプレートでの構築</li>
+              <li>カスタムフィールドでの機能追加</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="team reveal">
+          <p class="team__label en">Team</p>
+          <h3 class="team__title">障がいのある方と、<br>一緒につくる。</h3>
+          <div class="team__body">
+            <p>就労支援事業所のWeb制作チームとして、デザインなどの作業をできるだけ障がいのある方にお願いしてきました。メンバーごとに特性が違うので、その人に合った作業を選んで渡すようにしていました。</p>
+            <p>共通していたのは、作業の内容がはっきりしないと不安になる方が多かったことです。そのため作業はできるだけ具体的に切り分けて渡し、正社員が横について一緒に進めるようにしました。納期に余裕があればメンバーに任せ、急ぎの案件は正社員で仕上げるなど、品質と納期を守りながらメンバーの活躍の場をつくることを大切にしてきました。</p>
+            <p>あわせて、障がいのある方へのWebの技術指導も担当しました。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">Process</h2>
+            <p class="sec-head__ja">制作の進め方</p>
+          </div>
+        </div>
+        <ol class="process reveal">
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">ヒアリング</h3><p class="step__en">Hearing</p><p class="step__text">目的・ターゲット・課題を打ち合わせで整理。</p></li>
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">企画・提案</h3><p class="step__en">Planning</p><p class="step__text">サイト形式と構成を提案。原稿はお客様からいただき、社内DTP事業部のパンフレットを踏襲して組み立てることも。</p></li>
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">設計</h3><p class="step__en">Wireframe</p><p class="step__text">Adobe XDでワイヤーフレームを作成し、情報の順番と導線を設計。</p></li>
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">デザイン</h3><p class="step__en">Design</p><p class="step__text">デザイナーや障がいのある方に作業を依頼し、確認・修正を管理。</p></li>
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">コーディング</h3><p class="step__en">Coding</p><p class="step__text">自社のWordPressテンプレートで、レスポンシブに構築。</p></li>
+          <li class="step"><div class="step__bar"></div><h3 class="step__title">公開・改善</h3><p class="step__en">Launch &amp; Improve</p><p class="step__text">更新依頼にメールやLINE WORKSで対応。案件によってはGA4・広告運用で効果を測り、改善まで担当。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--white" id="skills">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">Skills</h2>
+            <p class="sec-head__ja">スキル・使用ツール</p>
+          </div>
+        </div>
+        <div class="skills reveal">
+          <div class="skill-group">
+            <h3 class="skill-group__title">Coding</h3><p class="skill-group__ja">実装</p>
+            <ul><li>HTML</li><li>CSS / SCSS</li><li>JavaScript</li><li>jQuery</li><li>WordPress</li><li>カスタムフィールド</li><li>PHP</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Design &amp; Tools</h3><p class="skill-group__ja">デザイン・ツール</p>
+            <ul><li>Adobe XD</li><li>Photoshop</li><li>Illustrator</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Direction</h3><p class="skill-group__ja">ディレクション</p>
+            <ul><li>ヒアリング</li><li>情報設計・構成設計</li><li>ワイヤーフレーム</li><li>CMS設計</li><li>予算・納期の決定</li><li>進行管理</li><li>チームマネジメント（4名）</li><li>公開後の更新対応</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Marketing</h3><p class="skill-group__ja">集客・解析</p>
+            <ul><li>Google広告</li><li>GA4</li><li>Google Search Console</li><li>データにもとづくLP改善</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Workflow</h3><p class="skill-group__ja">業務改善・コミュニケーション</p>
+            <ul><li>ChatGPT（生成AIでの業務フロー設計）</li><li>Google Apps Script（GAS）</li><li>Googleフォーム</li><li>Googleスプレッドシート</li><li>Notion</li><li>LINE WORKS</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Learning</h3><p class="skill-group__ja">学習中</p>
+            <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>基本情報技術者試験</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-head__en reveal">About</h2>
+            <p class="sec-head__ja">プロフィール</p>
+          </div>
+        </div>
+        <div class="about reveal">
+          <div>
+            <h3 class="about__name" data-profile="name" data-hint="氏名"></h3>
+            <p class="about__name-en" data-profile="nameEn" data-hint="ローマ字表記"></p>
+            <p class="about__bio" data-profile="bio" data-hint="自己紹介文（経歴・Webの仕事を始めたきっかけ・大切にしていること）" data-block></p>
+            <dl class="about__table">
+              <div><dt>職種</dt><dd>Webディレクター（実装まで対応可）</dd></div>
+              <div><dt>担当領域</dt><dd>打ち合わせ／ディレクション／コーディング／広告運用・解析</dd></div>
+            </dl>
+            <ol class="career">
+              <li><span class="career__date en">2019.04 – 2020.08</span><strong>株式会社アビリブ</strong><p>観光業界向けWeb制作会社。ホテルサイトの保守運用を担当し、1施設分だったサイトを全ホテル分に複製・展開。</p></li>
+              <li><span class="career__date en">2020.10 – 2026.06</span><strong>ワンダーストレージクリエイション株式会社</strong><p>Webチーム係長。本ポートフォリオの制作実績を担当。メンバー4名のマネジメント、事業計画・予算管理、利用者約20名の就労訓練・就職活動の支援も統括。</p></li>
+              <li><span class="career__date en">2026.07 – 現在</span><strong>BPO企業（現職）</strong><p>土木業界クライアント向けの安全書類の作成・管理業務。</p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--dark contact" id="contact">
+      <div class="container">
+        <h2 class="sec-head__en reveal">Contact</h2>
+        <p class="sec-head__ja" style="margin-top:12px">ご覧いただきありがとうございました。</p>
+        <a class="contact__big reveal" data-mail href="#contact"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span data-year></span> Yasuda Shin.</footer>
+
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

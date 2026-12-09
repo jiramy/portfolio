@@ -1,0 +1,7 @@
+# notes / tooling (not published)
+ANSWERS.md
+QUESTIONS.md
+tools/
+node_modules/
+# leftover files from a broken capture run
+assets/works$k-*.png
